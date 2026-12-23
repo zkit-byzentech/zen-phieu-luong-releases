@@ -6,6 +6,10 @@
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWUViVzBZd3JUYkU0cE1rL3hCUHhQWjR1ejFFUGVQOE1hME1KdmZsMGpEcTdSUlRQaE1JOEp0bDZPaVZob0lOcGRWNUx6NEplZ09CaFpSaHNwc2k3SkFjU0tDY01uNmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI2OTcyCWZpbGU6WmVuIC0gUGhp4bq/dSBsxrDGoW5nXzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQowK3gwbVZDaUU0U0MycFhVUlI0aUtRaGo1R054ZnB4UTJUdFhtZVY3Q3Y2UmUyUWpDRTVZNW1iQlVVVEJ2T2tlVHVieVprd2x0ckJ0am5PNit6MHVEdz09Cg==",
       "url": "https://github.com/zkit-byzentech/zen-phieu-luong-releases/releases/download/v1.0.1/ZenPhieuLuong-Setup-1.0.1.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWUViVzBZd3JUYkhnWVFRSHlENVJDTTEwZllYckF1WGIyWm0zS3FNNWp6VHRRMjZBaEFaODlqbGllaS9YekpqeXd5aXVYSnlTY2t2ZzZzV05XZDlCWUIwSHcwV1E0YVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM5MTUwCWZpbGU6WmVuIC0gUGhp4bq/dSBsxrDGoW5nLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMQpieHpwa3hCU0lHS3NScG82a0lXUm9zTmZ5YXh2L0hEMnlnc1hZSHRZak9Fbm11UTFvYXFGOG9uYXN2R0VCb0FxRmlaelVGQllveFVIaW9rNDA1RzVCZz09Cg==",
+      "url": "https://github.com/zkit-byzentech/zen-phieu-luong-releases/releases/download/v1.0.1/ZenPhieuLuong-1.0.1-macos-arm64.app.tar.gz"
     }
   }
 }
